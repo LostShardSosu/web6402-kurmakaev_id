@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рейтинг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Аналитика Юмора</h1>
+        <div class="menu">
+            <a href="index.html" class="menu__link">Главная</a>
+            <a href="jokes.html" class="menu__link">Короткие анекдоты</a>
+            <a href="long.html" class="menu__link">История про записку</a>
+            <a href="rating.html" class="menu__link menu__link--active">Рейтинг тем</a>
+            <a href="form.html" class="menu__link">Предложить анекдот</a>
+        </div>
+
+        <h2>Популярность тем в анекдотах</h2>
+        <p id="ratingStatus" class="status-message">Загрузка данных с сервера...</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th class="align-left">Тематика анекдота</th>
+                    <th class="align-center">Уровень смеха (0-10)</th>
+                    <th class="align-right">Количество в базе</th>
+                </tr>
+            </thead>
+            <tbody id="ratingTableBody">
+                
+            </tbody>
+        </table>
+    </div>
+
+    <script src="rating.js"></script>
+</body>
+</html>
